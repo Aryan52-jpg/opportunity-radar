@@ -1,0 +1,96 @@
+# Who you are and what you're looking for.
+# Claude uses this to score every opportunity, so be specific.
+#
+# Privacy tip: this repo is public. If you'd rather not publish your details,
+# leave this file generic and put your real profile in a GitHub secret named
+# RADAR_PROFILE (paste the whole YAML). The secret overrides this file.
+
+name: "Your Name"
+college: "Your College"          # used to build alumni search links
+year: "3rd year B.Tech"          # e.g. "2nd year B.Tech", "final year", "new grad 2027"
+degree: "B.Tech"
+
+target_roles:
+  - AI / LLM Engineer
+  - Machine Learning Engineer
+  - Research Engineer
+  - Applied Scientist
+  - Data Scientist
+
+skills:
+  - Python
+  - PyTorch
+  - Transformers / LLMs
+  - RAG and vector databases
+  - SQL
+
+# What kinds of openings you'll take
+opportunity_types:
+  - internship
+  - new grad / entry level
+  - research assistant / pre-doc
+  - paid AI training / evaluation work (Outlier, Mercor, micro1, etc.)
+
+locations:
+  - India
+  - Remote
+
+# Free-text notes Claude should keep in mind when scoring
+notes: >
+  Indian college student. Prefer roles open to students or freshers in India or
+  fully remote worldwide. Skip anything that needs 3+ years of experience or US
+  work authorization.
+
+# Cheap keyword filter applied BEFORE Claude, to keep API costs down.
+filters:
+  title_include:      # title must match at least one (case-insensitive substring)
+    - " ai"
+    - "ai "
+    - "ml"
+    - "machine learning"
+    - "llm"
+    - "deep learning"
+    - "nlp"
+    - "research"
+    - "scientist"
+    - "data"
+    - "intern"
+    - "new grad"
+    - "graduate"
+    - "fellow"
+    - "residen"
+    - "applied"
+    - "inference"
+    - "model"
+  title_exclude:      # drop if title matches any of these
+    - "senior"
+    - "sr."
+    - "staff"
+    - "principal"
+    - "director"
+    - "manager"
+    - "head of"
+    - "vp"
+    - "lead"
+    - "architect"
+    - "recruit"
+    - "sales"
+    - "account"
+    - "counsel"
+  location_include:   # location must match one; jobs with no location are kept
+    - "india"
+    - "bangalore"
+    - "bengaluru"
+    - "hyderabad"
+    - "delhi"
+    - "gurgaon"
+    - "gurugram"
+    - "noida"
+    - "mumbai"
+    - "pune"
+    - "chennai"
+    - "remote"
+    - "anywhere"
+    - "worldwide"
+
+min_score: 6          # only items Claude scores >= this (0-10) go in the report

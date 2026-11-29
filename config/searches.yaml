@@ -1,0 +1,18 @@
+# Web searches for openings that aren't on the watched job boards.
+# Runs through Tavily (needs TAVILY_API_KEY; free tier is enough).
+# Results from the last `time_range` only.
+
+time_range: week        # day | week | month
+max_results: 8          # per query
+
+queries:
+  - 'site:jobs.ashbyhq.com "machine learning" intern'
+  - 'site:job-boards.greenhouse.io "research engineer" intern'
+  - 'site:jobs.lever.co "machine learning" India'
+  - 'site:wellfound.com AI engineer intern remote India'
+  - 'site:ycombinator.com/companies jobs "AI engineer" intern'
+  - 'pre-doctoral research fellow machine learning India 2027'
+  - 'AI research internship India students apply'
+  - 'remote AI model evaluation contract students India'
+  - 'LLM open source fellowship 2027 applications open'
+  - '"research assistant" NLP professor India IIT IISc'

@@ -1,0 +1,56 @@
+# Company job boards to watch. Each one exposes a free public JSON feed.
+# To add a company, find its careers page URL:
+#   boards.greenhouse.io/<slug>  or job-boards.greenhouse.io/<slug>  -> greenhouse
+#   jobs.lever.co/<slug>                                              -> lever
+#   jobs.ashbyhq.com/<slug>                                           -> ashby
+# All slugs below were checked to return jobs in Nov 2026.
+
+greenhouse:
+  anthropic: Anthropic
+  scaleai: Scale AI
+  databricks: Databricks
+  togetherai: Together AI
+  xai: xAI
+  figureai: Figure AI
+  gleanwork: Glean
+  sambanovasystems: SambaNova
+  stabilityai: Stability AI
+  inmobi: InMobi
+  razorpaysoftwareprivatelimited: Razorpay
+  groww: Groww
+  mongodb: MongoDB
+  cloudflare: Cloudflare
+  gitlab: GitLab
+
+lever:
+  palantir: Palantir
+  meesho: Meesho
+  cred: CRED
+  hive: Hive AI
+
+ashby:
+  openai: OpenAI
+  cohere: Cohere
+  perplexity: Perplexity
+  elevenlabs: ElevenLabs
+  langchain: LangChain
+  modal: Modal
+  replit: Replit
+  sarvam: Sarvam AI
+  cursor: Cursor
+  harvey: Harvey
+  sierra: Sierra
+  cognition: Cognition
+  decagon: Decagon
+  baseten: Baseten
+  fireworks: Fireworks AI
+  writer: Writer
+  lovable: Lovable
+  suno: Suno
+  cerebras: Cerebras
+  anyscale: Anyscale
+  deepgram: Deepgram
+  composio: Composio
+  mercor: Mercor
+  llamaindex: LlamaIndex
+  pinecone: Pinecone
